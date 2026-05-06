@@ -1,0 +1,60 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #f8fafc, #dbeafe);
+  font-family: Inter, system-ui, sans-serif;
+  padding: 1rem;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.12);
+  text-align: center;
+}
+
+.counter-card h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+  color: #0f172a;
+}
+
+.count-display {
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.875rem;
+  margin-top: 2rem;
+}
+
+.counter-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+.counter-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px rgba(59, 130, 246, 0.24);
+}
+
+.counter-button:active {
+  transform: translateY(0);
+}
